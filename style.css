@@ -1,1 +1,54 @@
-/* Add styles here */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: 'Open sans';
+    --amarelo-claro: #FDF0B2;
+    --verde-folha: #35AE11;
+    --branco: #FFF;
+}
+
+.explorar-termos {
+    background-color: var(--amarelo-claro);
+    display: flex;
+    align-items: center;
+    padding-block: 40px;
+    padding-inline: 430px;
+    gap: 110px;
+    font-weight: 700;
+}
+
+.explorar-termos img {
+    width: 368px;
+    height: 333px;
+}
+
+.explorar-termos button {
+    align-self: center;
+    border: none;
+    background-color: var(--verde-folha);
+    color: var(--branco);
+    border-radius: 20px;
+    height: 55px;
+    width: 250px;
+    font-weight: 700;
+    font-size: 23px;
+}
+
+.textos-explorar {
+    display: flex;
+    flex-direction: column;
+}
+
+.textos-explorar h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.textos-explorar h2 {
+    font-size: 23px;
+    margin-bottom: 30px;
+}
